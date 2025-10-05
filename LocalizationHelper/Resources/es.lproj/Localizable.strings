@@ -1,0 +1,10 @@
+/* 
+  Localizable.strings
+  LocalizationHelper
+
+  Created by Aashish Lamsal on 05/10/2025.
+  
+*/
+
+"hello_world" = "Hola Mundo";
+"localized_text" = "You Select Spanish";
